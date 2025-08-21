@@ -8,12 +8,21 @@
 
 ## 🧑‍💻 Team
 
-| **Group X**                 |
-|-----------------------------|
-| Name 1                      |
-| Name 2                      |
-| Name 3                      |
-| Name 4                      |
+| **Name** | **Role**        |
+|-----------|----------------|
+| Name 1    | Role 1         |
+| Name 2    | Role 2         |
+| Name 3    | Role 3         |
+| Name 4    | Role 4         |
+
+## 🧑‍💻 Team (Example, nanti hapus aja)
+
+| **Name** | **Role**        |
+|-----------|----------------|
+| John Doe  | Project Manager |
+| Jane Smith| Backend Dev     |
+| Alex Lee  | Frontend Dev    |
+| Maria Kim | UI/UX Designer  |
 
 ---
 
@@ -60,3 +69,4 @@ cd your-repo
 - Node.js versi ...
 - Python versi ...
 - ...
+
